@@ -9,6 +9,7 @@
 <SeoHead
   title={`${status} — Scruple Pools`}
   description="The requested Scruple mining pool page could not be loaded."
+  robots="noindex, nofollow"
 />
 
 <div class="container section">

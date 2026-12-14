@@ -135,6 +135,28 @@
   title="{pool?.name ?? 'Pool Detail'} — Scruple Pools"
   description="Live hashrate, decentralization score, blocks, aggregate payouts, and scruple-pool-v1 quick-connect config for {pool?.name ?? 'this Scruple mining pool'}."
   path="/pool/{pool?.id ?? ''}"
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: `${pool?.name ?? 'Pool Detail'} — Scruple Mining Pool`,
+      url: `https://pools.scruple.money/pool/${pool?.id ?? ''}`,
+      description: `Live RandomX hashrate, blocks, aggregate payouts, and TLS wss:// setup for ${pool?.name ?? 'this Scruple mining pool'}.`
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Scruple Pools', item: 'https://pools.scruple.money/' },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: pool?.name ?? 'Pool Detail',
+          item: `https://pools.scruple.money/pool/${pool?.id ?? ''}`
+        }
+      ]
+    }
+  ]}
 />
 
 <div class="container page-wrap">

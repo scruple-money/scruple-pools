@@ -172,6 +172,30 @@
   title="Scruple Pools — Live XSL Mining Pool Telemetry & Decentralization"
   description="Real-time Scruple (XSL) RandomX mining pool tracker with hashrate distribution, Nakamoto & HHI decentralization analytics, pool comparison, and CLI/GUI quick-start commands."
   path="/"
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'Scruple Pools',
+      url: 'https://pools.scruple.money/',
+      description:
+        'Live Scruple (XSL) RandomX mining pool telemetry, decentralization tracker, pool picker, and public JSON API.'
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebApplication',
+      name: 'Scruple Pools Telemetry & Decentralization Dashboard',
+      url: 'https://pools.scruple.money/',
+      applicationCategory: 'UtilitiesApplication',
+      operatingSystem: 'All',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD'
+      }
+    }
+  ]}
 />
 
 <div class="container section dashboard-stack" class:has-compare-dock={selectedIds.length > 0}>

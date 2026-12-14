@@ -269,6 +269,24 @@
   title="Pool Picker & Decentralization Wizard — Scruple Pools"
   description="Find the best Scruple (XSL) RandomX mining pool or solo mining setup based on decentralization, region, fees, minimum payout, and your CPU hashrate."
   path="/picker"
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: 'Scruple Pool Picker & Decentralization Wizard',
+      url: 'https://pools.scruple.money/picker',
+      description:
+        'Interactive Scruple (XSL) mining pool recommendation wizard and solo mining estimator.'
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Scruple Pools', item: 'https://pools.scruple.money/' },
+        { '@type': 'ListItem', position: 2, name: 'Pool Picker', item: 'https://pools.scruple.money/picker' }
+      ]
+    }
+  ]}
 />
 
 <div class="container picker-page">

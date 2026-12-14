@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pools.scruple.money/sitemap.xml

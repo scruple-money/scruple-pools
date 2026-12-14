@@ -348,6 +348,24 @@ scruple mine --network mainnet \\
   title="Developer API & CLI/GUI Integration — Scruple Pools"
   description="Public CORS-enabled JSON API (/api/v1/*) for Scruple CLI, Scruple Desktop GUI pools.json integration, live pool telemetry, and decentralization metrics."
   path="/api"
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: 'Scruple Pools Developer JSON API Documentation',
+      url: 'https://pools.scruple.money/api',
+      description:
+        'Public CORS-enabled JSON API (/api/v1/*) for Scruple CLI, Desktop GUI pools.json integration, and live pool telemetry.'
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Scruple Pools', item: 'https://pools.scruple.money/' },
+        { '@type': 'ListItem', position: 2, name: 'Developer API', item: 'https://pools.scruple.money/api' }
+      ]
+    }
+  ]}
 />
 
 <article class="container api-page">
