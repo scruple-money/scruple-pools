@@ -491,6 +491,7 @@ async function performPoll() {
       region_label: config.region_label,
       payout_scheme: config.payout_scheme,
       software: config.software,
+      software_url: config.software_url ?? null,
       privacy_mode: config.privacy_mode,
       color: config.color,
       notes: config.notes,

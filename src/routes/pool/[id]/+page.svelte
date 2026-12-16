@@ -221,7 +221,20 @@
         </div>
         <div>
           <dt>Software</dt>
-          <dd>{pool?.software ?? 'scruple-pool-v1'}</dd>
+          <dd>
+            {#if pool?.software_url}
+              <a
+                href={pool.software_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="accent-link"
+              >
+                {pool.software} ↗
+              </a>
+            {:else}
+              {pool?.software ?? 'scruple-pool-v1'}
+            {/if}
+          </dd>
         </div>
         <div>
           <dt>Privacy Mode</dt>
