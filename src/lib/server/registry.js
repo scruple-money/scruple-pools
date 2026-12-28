@@ -174,6 +174,34 @@ export const POOL_REGISTRY = [
       healthzUnsupported: false,
       cloudflare: false
     }
+  },
+  {
+    id: 'nostr-scruple-pool',
+    name: 'Nostr Scruple Pool',
+    network: 'mainnet',
+    protocol: 'scruple-pool-v1',
+    website: 'https://xsl.nostrwat.ch',
+    ws_url: 'wss://xsl.nostrwat.ch/ws',
+    api_base_url: 'https://xsl.nostrwat.ch',
+    tls: true,
+    stratum_tcp: null,
+    regions: ['EU'],
+    region_label: 'Europe',
+    payout_scheme: 'PPLNS',
+    software: 'scruple-pool',
+    privacy_mode: 'private',
+    color: '#dd00ff',
+    notes: 'Community-operated scruple-pool instance with private-by-default stats and TLS 1.3.',
+    fallback_fee_bps: 100,
+    fallback_min_payout_grains: 10_000_000,
+    quirks: {
+      historyUnsupported: false,
+      flatHistoryArray: false,
+      canonicalStatus: false,
+      zeroEffortIsNull: false,
+      healthzUnsupported: false,
+      cloudflare: false
+    }
   }
 ];
 
