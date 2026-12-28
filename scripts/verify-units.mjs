@@ -131,9 +131,9 @@ test('format.js: duration, ETA, age, CLI commands, and bitsToDifficultyHashes', 
 // ---------------------------------------------------------------------------
 // 2. registry.js tests
 // ---------------------------------------------------------------------------
-test('registry.js: 10 verified mainnet pools with valid wss:// URLs and Argonpool quirks', () => {
-  assert.equal(POOL_REGISTRY.length, 10);
-  const expectedIds = ['mycelium', 'scruple-eu', 'argonpool', 'shaving-kiwi', 'grainsreaper', 'spool-99kb', 'scruplepool', 'grains-reaper', 'scruple-party', 'fiatjaf'];
+test('registry.js: 11 verified mainnet pools with valid wss:// URLs and Argonpool quirks', () => {
+  assert.equal(POOL_REGISTRY.length, 11);
+  const expectedIds = ['mycelium', 'scruple-eu', 'argonpool', 'shaving-kiwi', 'grainsreaper', 'spool-99kb', 'scruplepool', 'grains-reaper', 'scruple-party', 'fiatjaf', 'nostr-scruple-pool'];
   for (const id of expectedIds) {
     const cfg = getPoolConfig(id);
     assert.ok(cfg, `Missing pool ${id}`);
