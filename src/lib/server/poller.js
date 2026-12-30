@@ -427,7 +427,7 @@ function pickPoolNetworkHint(pollResults) {
 async function performPoll() {
   const nowSecs = Math.floor(Date.now() / 1000);
 
-  // Poll all 6 pools in parallel
+  // Poll all registered pools in parallel
   const pollResults = await Promise.all(POOL_REGISTRY.map((cfg) => pollSinglePool(cfg)));
   const poolHint = pickPoolNetworkHint(pollResults);
   const networkStats = await fetchNetworkStats(poolHint);
